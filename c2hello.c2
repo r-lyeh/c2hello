@@ -1,0 +1,5 @@
+void hello(const char *name = "world") [[export]] { puts(f"hello {name}! from an external github module ({__FILE__LINE__})"); }
+
+main() {
+	hello();
+}
